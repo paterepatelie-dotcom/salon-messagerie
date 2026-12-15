@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: salon-messagerie
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /info
+    envVars:
+      - key: PASSWORD
+        sync: false        # Render vous demandera de saisir le mot de passe
+      - key: REQUIRE_PASSWORD
+        value: "1"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: OPEN_BROWSER
+        value: "0"

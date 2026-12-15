@@ -1,0 +1,9 @@
+{
+  "name": "wifi-chat",
+  "version": "1.0.0",
+  "description": "Messagerie instantanée pour les personnes connectées au même wifi",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=16" },
+  "license": "MIT"
+}

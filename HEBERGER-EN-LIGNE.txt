@@ -1,0 +1,27 @@
+SALON EN LIGNE : tout le monde se connecte avec un simple lien, sans installer quoi que ce soit
+==============================================================================================
+Durée : environ 10 minutes, une seule fois. Gratuit (aucune carte bancaire demandée à l'heure où ceci est écrit).
+
+1) Mettre les fichiers sur GitHub
+   - Créez un compte gratuit sur https://github.com
+   - Cliquez sur "+" (en haut à droite) > "New repository". Nom : salon-messagerie. Cochez "Public". "Create repository".
+   - Sur la page du dépôt : "uploading an existing file".
+   - Dézippez wifi-chat.zip, ouvrez le dossier, sélectionnez TOUT son contenu
+     (server.js, package.json, render.yaml, le dossier public...) et glissez-le dans la page.
+   - Bouton vert "Commit changes".
+   Important : ne mettez PAS de fichier mot-de-passe.txt dans le dépôt.
+
+2) Créer le salon sur Render
+   - Créez un compte gratuit sur https://render.com (connexion possible avec GitHub).
+   - "New +" > "Blueprint" > choisissez votre dépôt salon-messagerie > "Connect".
+   - Render demande la valeur de PASSWORD : tapez le mot de passe du salon (6 caractères minimum, plus c'est long mieux c'est).
+   - "Deploy". Au bout de quelques minutes, vous obtenez une adresse du type
+     https://salon-messagerie-xxxx.onrender.com
+
+3) Donnez cette adresse + le mot de passe à vos amis. Ils l'ouvrent dans leur navigateur (téléphone ou PC).
+
+À SAVOIR
+ - Le salon se met en veille après un moment sans visite : la 1re personne qui arrive attend environ une minute.
+ - Les messages sont en mémoire : ils disparaissent quand le salon se met en veille ou est redéployé.
+ - Pour changer le mot de passe : Render > votre service > Environment > PASSWORD.
+ - Les conditions de l'offre gratuite de Render peuvent évoluer : vérifiez sur render.com.
