@@ -1,0 +1,13 @@
+{
+  "name": "agora-salon",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "backup": "node maintenance.js backup"
+  },
+  "license": "MIT"
+}
